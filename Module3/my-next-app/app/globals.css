@@ -210,6 +210,11 @@ h1, h2, h3 { font-family: var(--display); }
 .sidebar-card__label { color: var(--muted); font-size: 9px; font-weight: 650; }
 .live-pill { padding: 4px 7px; border-radius: 99px; background: #e8f7ef; color: var(--green); font-size: 8px; font-weight: 750; }
 .live-pill span { margin-right: 3px; font-size: 6px; }
+.live-pill--offline { background: #fff0ed; color: #b84a35; }
+.live-api-card p { margin: 10px 0 12px; color: var(--muted); font-size: 10px; line-height: 1.45; }
+.live-api-card__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; margin-top: 10px; }
+.live-api-card__stats span { display: grid; place-items: center; min-height: 48px; padding: 5px; border-radius: 9px; background: #faf6f1; color: var(--muted); font-size: 8px; text-align: center; }
+.live-api-card__stats strong { color: var(--green); font-size: 16px; }
 .delivery-card h3 { margin: 12px 0 4px; font-size: 13px; }
 .delivery-card p { margin: 0 0 12px; color: var(--muted); font-size: 10px; line-height: 1.45; }
 .delivery-progress { height: 4px; margin-bottom: 12px; overflow: hidden; border-radius: 99px; background: #f5e7dc; }

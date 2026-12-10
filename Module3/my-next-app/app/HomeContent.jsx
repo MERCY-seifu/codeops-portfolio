@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { restaurants } from '../lib/restaurants.js'
+import { LiveApiPanel } from './components/LiveApiPanel.jsx'
 
 const foodCategories = [
   { label: 'Injera & Wot', category: 'Main', icon: '♨' },
@@ -98,6 +99,7 @@ export function HomeContent() {
         </section>
 
         <aside className="home-sidebar" aria-label="Delivery and recommendations">
+          <LiveApiPanel />
           <section className="sidebar-card delivery-card">
             <div className="sidebar-card__topline">
               <span className="sidebar-card__label">Your delivery area</span>
