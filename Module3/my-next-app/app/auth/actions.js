@@ -63,7 +63,16 @@ export async function signUp(formData) {
       emailRedirectTo: new URL('/auth/callback', siteUrl).toString(),
     },
   })
-  if (error) redirect('/signup?error=registration')
+  // if (error) redirect('/signup?error=registration')
+  if (error) {
+  console.error('SUPABASE SIGNUP ERROR:', {
+    message: error.message,
+    status: error.status,
+    code: error.code,
+  })
+
+  redirect('/signup?error=registration')
+}
   if (data.session) redirect('/profile')
   redirect('/signin?notice=check-email')
 }
