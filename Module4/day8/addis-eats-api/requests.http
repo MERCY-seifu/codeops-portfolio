@@ -1,0 +1,73 @@
+@host = http://localhost:3000/api
+
+### list every restaurant
+GET {{host}}/restaurants
+
+### list open restaurants
+GET {{host}}/restaurants/open
+
+### filter restaurants by area
+GET {{host}}/restaurants?area=Bole
+
+### one restaurant
+GET {{host}}/restaurants/1
+
+### missing restaurant
+GET {{host}}/restaurants/99
+
+### create restaurant
+POST {{host}}/restaurants
+Content-Type: application/json
+
+{ "name": "Sishu", "area": "Kazanchis" }
+
+### bad restaurant area
+POST {{host}}/restaurants
+Content-Type: application/json
+
+{ "name": "Adama Kitchen", "area": "Adama" }
+
+### list every dish
+GET {{host}}/dishes
+
+### filter dishes by restaurant
+GET {{host}}/dishes?restaurantId=1
+
+### one dish
+GET {{host}}/dishes/1
+
+### missing dish
+GET {{host}}/dishes/99
+
+### create dish
+POST {{host}}/dishes
+Content-Type: application/json
+
+{ "name": "Minchet Abish", "restaurantId": 1, "priceSantim": 24000 }
+
+### create dish for missing restaurant
+POST {{host}}/dishes
+Content-Type: application/json
+
+{ "name": "Invalid Dish", "restaurantId": 999, "priceSantim": 1000 }
+
+### list every order
+GET {{host}}/orders
+
+### create order
+POST {{host}}/orders
+Content-Type: application/json
+
+{ "customerName": "Meron Tesfaye", "restaurantId": 1, "items": [{ "dishId": 1, "quantity": 2 }] }
+
+### one order
+GET {{host}}/orders/1
+
+### update order status
+PATCH {{host}}/orders/1/status
+Content-Type: application/json
+
+{ "status": "CONFIRMED" }
+
+### cancel order
+PATCH {{host}}/orders/1/cancel
