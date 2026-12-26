@@ -1,0 +1,7 @@
+Order status updated
+
+Selam {{customer}},
+
+{{restaurantName}} order #{{id}} is now {{status}}.
+
+{{appUrl}}/orders/{{id}}

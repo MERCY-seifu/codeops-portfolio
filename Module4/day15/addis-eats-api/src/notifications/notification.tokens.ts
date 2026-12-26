@@ -1,0 +1,2 @@
+export const MAILER = 'MAILER';
+export const SENT_NOTIFICATIONS = 'SENT_NOTIFICATIONS';
